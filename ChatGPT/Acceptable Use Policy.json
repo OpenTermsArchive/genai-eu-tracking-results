@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "event": {
-    "date": "2026-09-29T22:30:54.865Z",
+    "date": "2026-12-03T11:36:00.878Z",
     "serviceName": "ChatGPT",
     "sourceDocuments": [
       {
@@ -17,7 +17,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "aa5c27230881426bd9fdacdee33c2e2338e07acc"
+        "snapshotId": "88968a03c7cf30c149166848fcd77ccfb332cf16"
       },
       {
         "id": "policies-using-chatgpt-agent-in-line-with-our-policies",
@@ -32,7 +32,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "482e18be7c51cd6ff3ae3d17d2924eb13f5e9bf7"
+        "snapshotId": "e25e8a6196e1b66564f75089e2fc3ab454e2b00b"
       },
       {
         "id": "en-articles-20001152-what-to-know-about-the-sora-discontinuation",
@@ -47,7 +47,7 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "e754a95c9462ccbd42b91968e879112c1477f8fa"
+        "snapshotId": "21bb5f8931902b76d6ae1f7e2a6043d7a4539a20"
       },
       {
         "id": "policies-sharing-publication-policy",
@@ -62,8 +62,13 @@
         ],
         "executeClientScripts": true,
         "mimeType": "text/html",
-        "snapshotId": "44596ba1040ba6c6b866af89febbb7f9621637c3"
+        "snapshotId": "9a4b5cfeb45cb369f75bf6c10b02934e5b169fa3"
       }
-    ]
+    ],
+    "transientError": {
+      "reasons": [
+        "[fetch] Fetch failed: Received HTTP code 503 when trying to fetch 'https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation'"
+      ]
+    }
   }
 }
