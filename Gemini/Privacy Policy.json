@@ -1,0 +1,30 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-04T23:32:08.902Z",
+    "serviceName": "Gemini",
+    "sourceDocuments": [
+      {
+        "id": "privacy",
+        "fetch": "https://policies.google.com/privacy?hl=en-GB&gl=IE",
+        "select": [
+          "[role=\"article\"]"
+        ],
+        "remove": [
+          "img[src$='.svg']"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "214bbab04c8025222c7cf5059956006fdba5fc14"
+      },
+      {
+        "id": "gemini-answer-13594961",
+        "fetch": "https://support.google.com/gemini/answer/13594961?hl=en#gemini_apps&zippy=%2Cwhat-are-gemini-apps",
+        "select": [
+          ".cc"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "f6964a41b3297e45cf693767ff442c809c3eb427"
+      }
+    ]
+  }
+}
