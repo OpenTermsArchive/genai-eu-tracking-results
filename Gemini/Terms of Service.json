@@ -1,0 +1,39 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-04T23:32:06.165Z",
+    "serviceName": "Gemini",
+    "sourceDocuments": [
+      {
+        "id": "terms",
+        "fetch": "https://policies.google.com/terms?hl=en-GB&gl=IE",
+        "select": "[role=\"article\"]",
+        "remove": [
+          "img[src$='.svg']"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "0b856954dd869d83164cd2df67dfb9bbd95e4d56"
+      },
+      {
+        "id": "terms-generative-ai",
+        "fetch": "https://policies.google.com/terms/generative-ai?hl=en-GB&gl=IE",
+        "select": "[role=\"article\"]",
+        "remove": [
+          "img[src$='.svg']"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "7931a02e42996121451ac5f100ace8f3aeff060b"
+      },
+      {
+        "id": "terms-gemini-enterprise-business",
+        "fetch": "https://cloud.google.com/terms/gemini-enterprise/business",
+        "select": {
+          "startBefore": "h1",
+          "endAfter": "[role='toolbar']"
+        },
+        "mimeType": "text/html",
+        "snapshotId": "42aff5f3ddd9a3d54feb7d37a4da11a0c7da0a41"
+      }
+    ]
+  }
+}
