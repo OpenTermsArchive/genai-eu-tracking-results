@@ -1,0 +1,18 @@
+{
+  "status": "ok",
+  "event": {
+    "date": "2026-12-04T23:32:09.704Z",
+    "serviceName": "Gemini",
+    "sourceDocuments": [
+      {
+        "id": "terms-generative-ai-use-policy",
+        "fetch": "https://policies.google.com/terms/generative-ai/use-policy?hl=en-GB&gl=IE",
+        "select": [
+          "[role=\"article\"]"
+        ],
+        "mimeType": "text/html",
+        "snapshotId": "533c828451efdd86329a9bf166e45e1a0e76294b"
+      }
+    ]
+  }
+}
